@@ -1,3 +1,3 @@
 Welcome to the lonelyTwitterLab2 wiki!
 
-/Users/SarahS/Downloads/StoryBoard.png
+[StoryBoard](image/StoryBoard.png)
